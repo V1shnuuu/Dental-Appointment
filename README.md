@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="C:/Users/priya/.gemini/antigravity/brain/b61fef1f-7332-4fbe-9db8-cbc8323d8268/dental_app_banner_1777116736191.png" alt="Dental App UI Banner" width="100%" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"/>
+  <img src="docs/banner.png" alt="Dental App UI Banner" width="100%" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"/>
   
   <br />
   <br />
